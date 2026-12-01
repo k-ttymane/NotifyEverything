@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+*.apk
+*.jks
+*.keystore
+__pycache__/
+test-classes/
+notify-everything-*.txt
